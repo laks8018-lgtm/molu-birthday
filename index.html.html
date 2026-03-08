@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>To My Molu Ma</title>
+
+<style>
+
+body{
+margin:0;
+font-family:cursive;
+background:#ffb6c1;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+}
+
+.page{
+display:none;
+}
+
+#page1{
+display:block;
+}
+
+h1{
+font-size:60px;
+color:#ff0066;
+}
+
+.title{
+font-size:70px;
+color:#ff1493;
+}
+
+button{
+padding:12px 25px;
+font-size:20px;
+border:none;
+border-radius:20px;
+background:#ff1493;
+color:white;
+cursor:pointer;
+}
+
+input{
+padding:10px;
+font-size:18px;
+border-radius:10px;
+border:none;
+text-align:center;
+}
+
+.message{
+width:80%;
+margin:auto;
+font-size:22px;
+line-height:1.6;
+}
+
+.blink{
+animation:blink 1s infinite;
+font-size:40px;
+color:black;
+}
+
+@keyframes blink{
+0%{opacity:1;}
+50%{opacity:0;}
+100%{opacity:1;}
+}
+
+/* flying hearts */
+
+.heart{
+position:absolute;
+color:red;
+font-size:25px;
+animation:fly 8s linear infinite;
+}
+
+@keyframes fly{
+0%{transform:translateY(100vh) translateX(0);}
+100%{transform:translateY(-10vh) translateX(50px);}
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+let p=document.getElementById("pass").value;
+
+if(p=="04/03/2003"){
+document.getElementById("page1").style.display="none";
+document.getElementById("page2").style.display="block";
+}else{
+alert("Wrong Password My Love 😘");
+}
+}
+
+function nextPage(){
+document.getElementById("page2").style.display="none";
+document.getElementById("page3").style.display="block";
+}
+
+function showLove(){
+document.getElementById("loveText").style.display="block";
+}
+
+function goHome(){
+document.getElementById("page3").style.display="none";
+document.getElementById("page1").style.display="block";
+}
+
+</script>
+
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+
+<div id="page1" class="page">
+
+<div>
+
+<div class="title">TO MY MOLU MA 💖</div>
+
+<br>
+
+<h2>Enter The Password My Love</h2>
+
+<br>
+
+<input type="password" id="pass" placeholder="Enter Password">
+
+<br><br>
+
+<button onclick="checkPassword()">START</button>
+
+</div>
+
+</div>
+
+
+<!-- PAGE 2 -->
+
+<div id="page2" class="page">
+
+<div>
+
+<h1 style="color:black;">Happy Birthday My Love 🎂</h1>
+
+<div class="message">
+
+Thangoooo yepavume Happy aah Erunga🥰.Im there for you🫂.. Enaku ungala romba romba romba sola mudiyatha alavuku pudikum😘..Life long ungakuda erupen erukanum💯..yepavume enna love panite Erunga😁...Enku ungala patha umma kudukanum pola eruku😚..yepavume en mela love koraiyama erukanum😄..love you lots thangooo💞...Enakaga yelame panirukinga ungalukaga neraiya paniruken na nu theriyala😔..Love,Care, Surprise, Everything 🥹...Naa romba lucky to have you chloooo😩..My diamond 💎..My Gold..My infinity ♾️.. Everything ❤️...Yepavume nee mattum thaan🙈...
+I LOVE YOU CHLOOOOOOOOOOOOOOOOOOOOOO💋
+
+</div>
+
+<br>
+
+<button onclick="nextPage()">Next 💖</button>
+
+</div>
+
+</div>
+
+
+<!-- PAGE 3 -->
+
+<div id="page3" class="page">
+
+<div>
+
+<h2>You are the treasure my life gifted me. Without you, I am incomplete, molu ma. 💖</h2>
+
+<br>
+
+<div style="font-size:60px;cursor:pointer;" onclick="showLove()">💋</div>
+
+<br>
+
+<div id="loveText" class="blink" style="display:none;" onclick="goHome()">
+
+I LOVE YOU NIRANJAN 👩🏻‍❤️‍💋‍👨🏼
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- hearts -->
+
+<script>
+
+for(let i=0;i<40;i++){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="💖";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(5+Math.random()*5)+"s";
+document.body.appendChild(heart);
+}
+
+</script>
+
+</body>
+</html>
